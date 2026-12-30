@@ -42,7 +42,7 @@ function initStory() {
   $("gateTitle").textContent = "For " + STORY_CONFIG.name;
   $("welcomeDate").textContent = STORY_CONFIG.dateText;
   $("welcomeName").textContent = STORY_CONFIG.name;
-  $("welcomeSub").textContent = "A little corner of the internet, made just to celebrate your " + STORY_CONFIG.age + "th birthday.";
+  $("welcomeSub").textContent = "Today isn't just another date on the calendar — it's a quiet little celebration of the warmth, grace, and light you bring into this world.";
   $("cakeHeading").textContent = "Make a wish, " + STORY_CONFIG.name + "!";
   $("cakeLabel").textContent = STORY_CONFIG.age + "th Birthday";
   $("wishHeading").textContent = "Dear " + STORY_CONFIG.name + ",";
